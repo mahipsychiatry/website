@@ -54,5 +54,6 @@
 </div></footer>
 <script>{const d=[...document.querySelectorAll('.dd')],m=document.querySelector('.menu');d.forEach(x=>x.addEventListener('toggle',()=>{if(x.open)d.forEach(y=>{if(y!==x)y.open=false})}));document.addEventListener('click',e=>{d.concat(m).forEach(x=>{if(x&&x.open&&!x.contains(e.target))x.open=false})});document.addEventListener('keydown',e=>{if(e.key==='Escape')d.concat(m).forEach(x=>x.open=false)});document.querySelectorAll('nav a,.menu a').forEach(a=>a.addEventListener('click',()=>d.concat(m).forEach(x=>x.open=false)))}</script>
 <script src="https://widget-cdn.simplepractice.com/assets/integration-1.0.js"></script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2767474044d347c69e7941f19ed38eed"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
