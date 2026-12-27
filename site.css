@@ -209,3 +209,14 @@ ol.plain{margin:0;padding-left:26px;display:grid;gap:12px;font-size:18px}ol.plai
 .intro{grid-template-columns:minmax(0,1fr)}.intro .tx{padding:30px max(5vw,20px) 34px}.intro .pic{min-height:210px}.intro .pic:not(.over){order:-1;min-height:170px}.intro .over{padding-block:36px}}
 @media screen and (max-width:560px){.hold dl{grid-template-columns:minmax(0,1fr);gap:28px}.nums .in{gap:28px 24px}.nums b{font-size:29px}.nums b[lang=am]{font-size:27px}.nums span{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.tiles .art,.duo2 .art,.cc .art,.cc{transition:none!important}}
+
+.doc .short ul{gap:12px}.doc .short li{color:var(--ink)}.doc .fine2{font-size:15px;color:var(--soft)}
+.doc .foldbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:26px}.doc .foldbar h2{margin:0}.doc .foldbar .btn{min-height:44px;padding:8px 18px}
+.doc details.fold{border-top:1px solid var(--line)}.doc details.fold:last-of-type{border-bottom:1px solid var(--line)}
+.doc details.fold summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:16px 2px;min-height:48px}
+.doc details.fold summary::-webkit-details-marker{display:none}
+.doc details.fold summary h2{font-size:22px;margin:0}
+.doc details.fold summary::after{content:"+";font:400 28px/1 Figtree,sans-serif;color:var(--blue);flex:none}
+.doc details.fold[open] summary::after{content:"\2013"}
+.doc details.fold>div{display:grid;gap:14px;padding:4px 2px 24px}
+@media print{.doc .foldbar .btn,.stick,header nav,.menu{display:none}}

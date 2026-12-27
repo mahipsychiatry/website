@@ -2,7 +2,7 @@
 @font-face{font-family:ISerif;font-style:italic;src:url(lake/isi.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:DMS;font-style:normal;src:url(lake/dm.woff2) format("woff2");font-weight:300 900;font-display:swap}
 h1,h2,h3,.brand,.big,.facts b,.quote,.steps li::before,.fee b,.pro dd,.mega b,.menu div b,tbody th,.tally span,.tally b,.reach dd,footer b,.path .yr,.arch p b,.strip ul,.drive,.tiles b,.nums b,.hold dt,.steps li::before{font-family:ISerif,Georgia,serif!important}
-body,details.q summary::after,thead th,.check select,button,input,select,textarea{font-family:DMS,system-ui,sans-serif!important}
+body,details.q summary::after,thead th,.check select,.doc details.fold summary::after,button,input,select,textarea{font-family:DMS,system-ui,sans-serif!important}
 :root{--ink:#0f292e;--soft:#4e6669;--blue:#1d5560;--deep:#0f3036;--sun:#f5c78f;--peach:#e1ecea;--sky:#f4f6f5;--line:#dbe3e1;--veil:linear-gradient(#05171cb3,#05171c80)}
 body{background:#fbfcfb}h1,h2,h3,.big{font-weight:400!important;letter-spacing:-.01em}h1{font-size:clamp(46px,6vw,84px)!important}
 footer .in a{padding-block:6px}.crisis a{padding-block:9px}
